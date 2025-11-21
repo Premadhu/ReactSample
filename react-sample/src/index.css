@@ -1,0 +1,41 @@
+.containerForm{
+  display: flex;
+  /* flex-direction: column; */
+  justify-content: center;
+  align-items: center;
+}
+.form1 {
+      background: #fff;
+      padding: 25px 40px;
+      border-radius: 12px;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    textarea {
+        resize: vertical;
+        }
+    h2{
+        text-align: center;
+        color: #333;
+        margin-bottom: 20px;
+        }
+
+        label {
+        display: block;
+        margin-bottom: 6px;
+        color: #333;
+        font-weight: bold;
+        }
+
+        input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+        }
